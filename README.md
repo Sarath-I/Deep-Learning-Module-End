@@ -90,7 +90,6 @@ MSE	3154.7257543742976
 
 R² Score	0.4156083918282971
 
-(Update with your actual results)
 
 📊 Sample Visualizations
 
